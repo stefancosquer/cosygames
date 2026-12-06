@@ -1,0 +1,27 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "{{ site.url }}/#website",
+      "name": "Cosy Games",
+      "url": {{ site.url | append: '/' | jsonify }},
+      "inLanguage": ["en", "fr", "es"]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "{{ site.url }}/#app",
+      "name": "Cosy Games",
+      "url": {{ page.url | absolute_url | jsonify }},
+      "description": {{ t.description | jsonify }},
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Android",
+      "inLanguage": ["en", "fr", "es"],
+      "image": {{ '/assets/icon.svg' | absolute_url | jsonify }},
+      "featureList": {{ t.games | jsonify }}{% if site.play_store_available %},
+      "installUrl": {{ site.play_store_url | jsonify }}{% endif %}
+    }
+  ]
+}
+</script>

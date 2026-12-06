@@ -20,3 +20,10 @@
 - Every push to main deploys the site after validation; PRs never deploy. Publish
   only build/site/. Do not commit build output, installed gems or caches.
 - Communicate in French and distinguish local checks from public deployment.
+
+- Publisher editorial approval was explicitly confirmed on 6 December 2026.
+  Keep production pages indexable with `publication_reviewed: true`; local previews
+  and 404 remain noindex. This is not a legal certification. Do not invent missing
+  publisher details. Preserve the public Search Console verification token.
+- JSON-LD is non-executable metadata and is allowed; do not add invented reviews,
+  ratings or offers. Keep it consistent with visible FR/EN/ES content.

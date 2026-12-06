@@ -43,6 +43,12 @@ layout: default
     </div>
     <p class="limits">{{ t.limits }}</p>
   </section>
+  <section class="section faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">{{ t.faq_title | escape }}</h2>
+    {% for item in t.faq %}
+    <article><h3>{{ item[0] | escape }}</h3><p>{{ item[1] | escape }}</p></article>
+    {% endfor %}
+  </section>
   <section class="section contact">
     <div><h2>{{ t.contact_title }}</h2><p>{{ t.contact_body }}</p></div>
     <a href="mailto:{{ site.contact }}">{{ site.contact }}</a>

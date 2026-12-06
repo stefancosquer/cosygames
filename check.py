@@ -18,6 +18,11 @@ class Page(HTMLParser):
         self.lang = None
         self.h1 = 0
         self.scripts = 0
+        self.structured = []
+        self.in_json = False
+        self.json_text = ""
+        self.robots = None
+        self.canonical = None
         self.alternates = {}
 
     def handle_starttag(self, tag, attrs):
@@ -27,7 +32,15 @@ class Page(HTMLParser):
         if tag == 'h1':
             self.h1 += 1
         if tag == 'script':
-            self.scripts += 1
+            if attrs.get('type') == 'application/ld+json' and 'src' not in attrs:
+                self.in_json = True
+                self.json_text = ''
+            else:
+                self.scripts += 1
+        if tag == 'meta' and attrs.get('name') == 'robots':
+            self.robots = attrs.get('content')
+        if tag == 'link' and attrs.get('rel') == 'canonical':
+            self.canonical = attrs.get('href')
         if 'id' in attrs:
             assert attrs['id'] not in self.ids, 'Duplicate HTML id'
             self.ids.add(attrs['id'])
@@ -36,6 +49,15 @@ class Page(HTMLParser):
                 self.links.append(attrs[attr])
         if tag == 'link' and attrs.get('rel') == 'alternate':
             self.alternates[attrs['hreflang']] = attrs['href']
+
+    def handle_data(self, data):
+        if self.in_json:
+            self.json_text += data
+
+    def handle_endtag(self, tag):
+        if tag == 'script' and self.in_json:
+            self.structured.append(json.loads(self.json_text))
+            self.in_json = False
 
 
 def check():
@@ -53,13 +75,28 @@ def check():
         for kind, values in kinds.items():
             assert values.keys() == information['en'][kind].keys()
             assert [s['id'] for s in values['sections']] == [s['id'] for s in information['en'][kind]['sections']]
+    crawlable = 'Allow: /' in (OUTPUT/'robots.txt').read_text()
+    if crawlable:
+        assert 'Sitemap: https://cosygames.app/sitemap.xml' in (OUTPUT/'robots.txt').read_text()
     pages = {}
     for path in OUTPUT.rglob('*.html'):
         page = Page()
         page.feed(path.read_text())
         assert page.lang in content and page.h1 == 1, path
         assert page.scripts == 0, path
-        assert set(page.alternates) == {'en','fr','es','x-default'}, path
+        missing = path.name == '404.html'
+        assert set(page.alternates) == (set() if missing else {'en','fr','es','x-default'}), path
+        expected = 'https://cosygames.app/' + str(path.relative_to(OUTPUT)).removesuffix('index.html')
+        assert page.canonical == expected, (path, page.canonical)
+        assert ('noindex' in (page.robots or '')) == (missing or not crawlable), path
+        is_home = path.relative_to(OUTPUT).as_posix() in ('index.html', 'fr/index.html', 'es/index.html')
+        assert len(page.structured) == int(is_home), path
+        if is_home:
+            assert len(content[page.lang]['faq']) == 4
+            graph = page.structured[0]['@graph']
+            assert [item['@type'] for item in graph] == ['WebSite', 'MobileApplication']
+            assert graph[1]['featureList'] == content[page.lang]['games']
+            assert graph[1]['url'] == page.canonical
         pages[path.resolve()] = page
     assert len(pages) == 13, 'Twelve translated pages and one 404 required'
     for source, page in pages.items():

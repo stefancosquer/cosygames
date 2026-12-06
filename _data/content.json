@@ -91,7 +91,26 @@
     "data_help": "How to delete your data",
     "publisher_details": "Publisher information",
     "google_privacy": "Google Privacy Policy",
-    "download": "View on Google Play"
+    "download": "View on Google Play",
+    "faq_title": "Questions about Cosy Games",
+    "faq": [
+      [
+        "Which games are included?",
+        "Cosy Games brings together Sudoku, Word Guess, Minesweeper, Nonograms, Crosswords, Chess, international draughts and Yam’s in one Android app."
+      ],
+      [
+        "Does it work offline?",
+        "All eight games work offline, including puzzle generation and saved games. Internet access is needed for Google Play downloads, purchases and purchase restoration."
+      ],
+      [
+        "Is it only for e-ink readers?",
+        "No. The monochrome interface is designed with Android e-ink readers such as BOOX in mind, and also adapts to Android phones and tablets in portrait and landscape."
+      ],
+      [
+        "Can two people play?",
+        "Chess, international draughts and Yam’s support two players on the same device. Chess and draughts also offer an offline computer opponent. There is no online multiplayer."
+      ]
+    ]
   },
   "fr": {
     "language": "Français",
@@ -185,7 +204,26 @@
     "data_help": "Comment supprimer vos données",
     "publisher_details": "Informations sur l’éditeur",
     "google_privacy": "Politique de confidentialité de Google",
-    "download": "Voir sur Google Play"
+    "download": "Voir sur Google Play",
+    "faq_title": "Questions sur Cosy Games",
+    "faq": [
+      [
+        "Quels jeux sont inclus ?",
+        "Cosy Games réunit Sudoku, Mot à deviner, Démineur, Nonogrammes, Mots croisés, Échecs, Dames internationales et Yam’s dans une seule application Android."
+      ],
+      [
+        "Peut-on jouer hors ligne ?",
+        "Les huit jeux fonctionnent hors ligne, y compris la génération des grilles et la reprise des parties. Une connexion est nécessaire pour les téléchargements, les paiements et la restauration des droits via Google Play."
+      ],
+      [
+        "L’application est-elle réservée aux liseuses e-ink ?",
+        "Non. Son interface monochrome est pensée pour les liseuses Android à écran e-ink, notamment BOOX, et s’adapte aussi aux smartphones et tablettes Android, en portrait et en paysage."
+      ],
+      [
+        "Peut-on jouer à deux ?",
+        "Les Échecs, les Dames internationales et le Yam’s proposent un mode à deux sur le même appareil. Les Échecs et les Dames permettent aussi d’affronter l’application hors ligne. Il n’y a pas de multijoueur en ligne."
+      ]
+    ]
   },
   "es": {
     "language": "Español",
@@ -279,6 +317,25 @@
     "data_help": "Cómo eliminar tus datos",
     "publisher_details": "Información del editor",
     "google_privacy": "Política de privacidad de Google",
-    "download": "Ver en Google Play"
+    "download": "Ver en Google Play",
+    "faq_title": "Preguntas sobre Cosy Games",
+    "faq": [
+      [
+        "¿Qué juegos incluye?",
+        "Cosy Games reúne Sudoku, Adivina la palabra, Buscaminas, Nonogramas, Crucigramas, Ajedrez, Damas internacionales y Yam’s en una sola aplicación Android."
+      ],
+      [
+        "¿Se puede jugar sin conexión?",
+        "Los ocho juegos funcionan sin conexión, incluida la generación de puzzles y la reanudación de partidas. Se necesita internet para las descargas, los pagos y la restauración de compras a través de Google Play."
+      ],
+      [
+        "¿Es solo para lectores de tinta electrónica?",
+        "No. Su interfaz monocroma está pensada para lectores Android de tinta electrónica como BOOX, y también se adapta a teléfonos y tabletas Android, en vertical y horizontal."
+      ],
+      [
+        "¿Pueden jugar dos personas?",
+        "Ajedrez, Damas internacionales y Yam’s permiten jugar entre dos personas en el mismo dispositivo. Ajedrez y Damas también ofrecen un oponente controlado por la aplicación sin conexión. No hay multijugador en línea."
+      ]
+    ]
   }
 }

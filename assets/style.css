@@ -11,3 +11,5 @@
 @media(prefers-color-scheme:dark){.game-preview{--preview-ink:#fff;--preview-paper:#121212;--preview-gray:#606060}}
 
 .legal-details{margin:16px 0}.legal-details dt{font-weight:500}.legal-details dd{margin:0 0 12px;overflow-wrap:anywhere}.prose section{scroll-margin-top:24px}
+
+.faq article{max-width:760px;margin-top:28px}.faq h3{line-height:1.35;margin-bottom:10px}.faq p{color:var(--muted)}

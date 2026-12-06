@@ -3,7 +3,7 @@ url: "https://cosygames.app"
 baseurl: ""
 contact: contact@cosygames.app
 privacy_updated: "2026-12-06"
-publication_reviewed: false
+publication_reviewed: true
 host_privacy: "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
 destination: build/site
 include:
@@ -24,3 +24,6 @@ liquid:
 # Enable only after the public store listing is available.
 play_store_available: false
 play_store_url: "https://play.google.com/store/apps/details?id=app.cosygames"
+
+# Public verification token for the existing publisher Google account.
+google_site_verification: "IcV1EyGf9k2zf6aZRcavtPDRanp_9Sq2O85WOkOc6fY"

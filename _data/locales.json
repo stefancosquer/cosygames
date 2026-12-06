@@ -1,14 +1,17 @@
 {
   "en": {
     "path": "/",
-    "name": "English"
+    "name": "English",
+    "social_locale": "en_US"
   },
   "fr": {
     "path": "/fr/",
-    "name": "Français"
+    "name": "Français",
+    "social_locale": "fr_FR"
   },
   "es": {
     "path": "/es/",
-    "name": "Español"
+    "name": "Español",
+    "social_locale": "es_ES"
   }
 }

@@ -38,11 +38,10 @@ Configure the domain DNS for GitHub Pages, then enforce HTTPS when the certifica
 is available. Preserve email DNS records. See the official
 [custom-domain instructions](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
 
-The editorial review remains pending. At the publisher’s request (2 October 2026),
-public Preview/Draft banners are hidden. `publication_reviewed: false` still keeps
-`noindex` in production, without blocking deployment. Complete the
-publisher details, review the three policies and confirm the contact mailbox
-before setting it to true. This flag is an editorial status, not legal certification.
+Public Preview/Draft banners have been hidden since 2 October 2026. The publisher
+confirmed the editorial review on 6 December 2026: `publication_reviewed: true` allows production indexing.
+This flag records that editorial approval, not legal certification. Local builds
+and the 404 page remain `noindex`; confirmed private details remain unpublished.
 Contact: contact@cosygames.app.
 
 ## Google Play publication pages
@@ -101,10 +100,9 @@ Billing release notes document diagnostic logging; the app dependency audit
 also found device/system/network context in DataTransport. These texts are not
 a claim that the publisher receives gameplay telemetry.
 
-Still pending before removing the draft flag: settle the applicable publisher
-address/status disclosures for an app offering paid digital goods, review the
-support retention practice, and finish the Play Data safety declaration. Do not
-replace the missing legal details with a brand or invent a public address.
+Historical review items were publisher disclosures, support retention and the Play
+Data safety declaration. On 6 December the publisher confirmed the current texts.
+That approval does not invent missing legal details or authorize publishing a private address.
 
 ## Public launch — 6 December 2026
 
@@ -113,4 +111,23 @@ purchases. Interface and game languages can be chosen independently. The public
 Play release is being prepared; do not claim it is downloadable until the public
 listing is verified. Set `play_store_available: true` and update `availability`
 in all three languages once verified. The store URL is configured centrally.
-The existing editorial review flag and private publisher details are unchanged.
+Private publisher details remain unpublished.
+
+## Search discovery — 6 December 2026
+
+- Production allows crawlers through `robots.txt` and advertises `/sitemap.xml`.
+  The 12 public HTML pages are indexable; the 404 page and local previews are not.
+- Canonical URLs and FR/EN/ES/x-default alternates preserve the correct page type.
+- Homepages include factual WebSite/MobileApplication JSON-LD, with no fabricated
+  reviews, offers or ratings. The install URL follows `play_store_available`.
+- Visible translated questions explain offline use, supported devices and local
+  multiplayer. These are ordinary readable HTML, without scripts or hidden AI text.
+- `google_site_verification` is a public Search Console verification token for
+  the publisher's account. Keep it when updating templates.
+- Validate with `JEKYLL_ENV=production bundle exec jekyll build && python3 check.py`.
+  The checker rejects accidental noindex, canonical errors and executable scripts;
+  it parses the JSON-LD and checks language coverage.
+- After deployment, submit `/sitemap.xml` in Search Console and request indexing
+  of the three homepages. Submission does not guarantee indexing or a date.
+- GEO uses the same crawlable, factual content. No special AI file or ranking
+  promise is needed; see [Google's guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide).

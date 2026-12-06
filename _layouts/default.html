@@ -13,13 +13,18 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>{{ page_title | strip | escape }}</title>
   <meta name="description" content="{{ description | escape }}">
+  {% if site.google_site_verification %}<meta name="google-site-verification" content="{{ site.google_site_verification | escape }}">{% endif %}
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% unless page.kind == 'missing' %}
   {% for entry in site.data.locales %}
   {% assign target = entry[1].path | append: suffix %}
   <link rel="alternate" hreflang="{{ entry[0] }}" href="{{ target | absolute_url }}">
   {% endfor %}
   {% assign default_path = '/' | append: suffix %}
   <link rel="alternate" hreflang="x-default" href="{{ default_path | absolute_url }}">
+  {% endunless %}
+  <meta property="og:site_name" content="Cosy Games">
+  <meta property="og:locale" content="{{ locale.social_locale }}">
   <meta property="og:title" content="{{ page_title | strip | escape }}">
   <meta property="og:description" content="{{ description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
@@ -28,7 +33,10 @@
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
   {% if jekyll.environment != 'production' or page.kind == 'missing' or site.publication_reviewed != true %}
   <meta name="robots" content="noindex,nofollow">
+  {% else %}
+  <meta name="robots" content="index,follow,max-image-preview:large">
   {% endif %}
+  {% if page.kind == 'home' %}{% include structured-data.html %}{% endif %}
 </head>
 <body>
   <a class="skip" href="#main">{{ t.skip }}</a>
