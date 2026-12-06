@@ -25,6 +25,9 @@ Open http://127.0.0.1:7358/fr/. Jekyll builds to `build/site/`.
 - `_layouts/` and `_includes/`: Liquid templates and original game miniatures.
   Google Play icon: Simple Icons (CC0), provenance in `assets/google-play-license.md`.
 - `assets/`: styles, app icon and local Roboto fonts. Font license: `assets/LICENSE.txt`.
+  `favicon.svg` reuses the app icon geometry with its own `prefers-color-scheme`
+  styles: black on light browser chrome, white on dark. Keep `icon.svg` unchanged
+  for the header, where the page CSS already handles the dark variant.
 - Game miniatures reproduce the app home screen, including localised examples.
   Keep their composition and palette in sync when the app artwork changes.
 
