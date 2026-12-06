@@ -108,7 +108,8 @@ That approval does not invent missing legal details or authorize publishing a pr
 
 The site describes version 1.0, its five daily game sessions and optional one-time
 purchases. Interface and game languages can be chosen independently. The public
-Play link is visible on all three homepages, with no pending-release message,
+Play link is visible as a compact text-only button on all three homepages,
+without an arrow or pending-release message,
 as requested by the publisher. The store URL is configured centrally. Public
 availability remains unconfirmed: keep `play_store_available: false` until the
 anonymous listing is verified; this flag controls the structured install URL.
@@ -133,12 +134,12 @@ Private publisher details remain unpublished.
 - GEO uses the same crawlable, factual content. No special AI file or ranking
   promise is needed; see [Google's guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide).
 
-Search Console status at deployment (6 December 2026): URL-prefix property
-`https://cosygames.app/` verified for the publisher. Sitemap submitted, but Google
-initially reports it could not be fetched. Its live inspection of `/fr/` still
-uses the old blocking robots.txt (report last fetched 30 November, 27 bytes).
-A robots.txt recrawl request was accepted. The deployed file now allows crawling,
-and all 12 sitemap pages return HTTP 200 without noindex. Recheck Google's
-robots.txt report before retrying homepage indexing; no indexing request was
-accepted yet and no search appearance is claimed.
+Search Console status checked on 6 December 2026: URL-prefix property
+`https://cosygames.app/` verified for the publisher. Google fetched the updated
+67-byte robots.txt on 6 December at 16:11 and it allows crawling. Indexing requests
+were accepted for all three homepages. The Spanish inspection already reports
+that the page is indexed; the new request asks Google to refresh its content.
+The sitemap was resubmitted after its initial fetch failure, but a successful
+sitemap fetch has not yet been confirmed. Requests do not guarantee an indexing
+date or search ranking.
 Google generative-search visibility is set to inherited `Include`; no change was needed.
