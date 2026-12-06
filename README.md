@@ -23,6 +23,7 @@ Open http://127.0.0.1:7358/fr/. Jekyll builds to `build/site/`.
 - `_data/publisher.json`: confirmed public publisher details; omitted fields remain unpublished.
 - `_config.yml`: domain, public contact, policy date and editorial review flag.
 - `_layouts/` and `_includes/`: Liquid templates and original game miniatures.
+  Google Play icon: Simple Icons (CC0), provenance in `assets/google-play-license.md`.
 - `assets/`: styles, app icon and local Roboto fonts. Font license: `assets/LICENSE.txt`.
 - Game miniatures reproduce the app home screen, including localised examples.
   Keep their composition and palette in sync when the app artwork changes.
@@ -108,7 +109,7 @@ That approval does not invent missing legal details or authorize publishing a pr
 
 The site describes version 1.0, its five daily game sessions and optional one-time
 purchases. Interface and game languages can be chosen independently. The public
-Play link is visible as a compact text-only button on all three homepages,
+Play link is visible as a compact button with the monochrome Google Play logo on all three homepages,
 without an arrow or pending-release message,
 as requested by the publisher. The store URL is configured centrally. Public
 availability remains unconfirmed: keep `play_store_available: false` until the
