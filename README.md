@@ -108,9 +108,10 @@ That approval does not invent missing legal details or authorize publishing a pr
 
 The site describes version 1.0, its five daily game sessions and optional one-time
 purchases. Interface and game languages can be chosen independently. The public
-Play release is being prepared; do not claim it is downloadable until the public
-listing is verified. Set `play_store_available: true` and update `availability`
-in all three languages once verified. The store URL is configured centrally.
+Play link is visible on all three homepages, with no pending-release message,
+as requested by the publisher. The store URL is configured centrally. Public
+availability remains unconfirmed: keep `play_store_available: false` until the
+anonymous listing is verified; this flag controls the structured install URL.
 Private publisher details remain unpublished.
 
 ## Search discovery — 6 December 2026
