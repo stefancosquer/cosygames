@@ -22,7 +22,7 @@
         {
           "id": "content",
           "title": "Website content",
-          "body": "Cosy Games presents eight offline puzzle and board games for Android. The app is in testing and is not yet publicly available. It offers life packs and unlimited lives through Google Play, without advertising or subscriptions. No payments take place on this website."
+          "body": "Cosy Games presents eight offline puzzle and board games for Android. It offers life packs and unlimited lives through Google Play, without advertising or subscriptions. No payments take place on this website."
         },
         {
           "id": "resources",
@@ -60,7 +60,7 @@
         {
           "id": "limits",
           "title": "Lives",
-          "body": "Five daily lives are reset each day without accumulation and are used before additional lives. Resuming a game does not use a life. Packs and unlimited lives are available through Google Play in compatible test versions. Packs remain on the installation and are lost after data deletion or uninstallation; unlimited lives can be restored with the same Google Play account. No on-demand hints or advertising."
+          "body": "Five daily lives are reset each day without accumulation and are used before additional lives. Resuming a game does not use a life. Packs and unlimited lives are available through Google Play. Packs remain on the installation and are lost after data deletion or uninstallation; unlimited lives can be restored with the same Google Play account. No on-demand hints or advertising."
         },
         {
           "id": "e-ink",
@@ -93,7 +93,7 @@
         {
           "id": "content",
           "title": "Contenu du site",
-          "body": "Cosy Games présente huit jeux de réflexion et de société hors ligne pour Android. L’application est en test et n’est pas encore disponible au public. Elle propose des packs de vies et des vies illimitées via Google Play, sans publicité ni abonnement. Aucun paiement n’est effectué sur ce site."
+          "body": "Cosy Games présente huit jeux de réflexion et de société hors ligne pour Android. Elle propose des packs de vies et des vies illimitées via Google Play, sans publicité ni abonnement. Aucun paiement n’est effectué sur ce site."
         },
         {
           "id": "resources",
@@ -131,7 +131,7 @@
         {
           "id": "limits",
           "title": "Vies",
-          "body": "Cinq vies du jour sont réinitialisées chaque jour, sans cumul, et utilisées avant les vies supplémentaires. Reprendre une partie ne consomme pas de vie. Les packs et l’illimité sont disponibles via Google Play dans les versions de test compatibles. Les packs restent sur l’installation et sont perdus après effacement ou désinstallation ; l’illimité se restaure avec le même compte Google Play. Aucun indice à la demande ni publicité."
+          "body": "Cinq vies du jour sont réinitialisées chaque jour, sans cumul, et utilisées avant les vies supplémentaires. Reprendre une partie ne consomme pas de vie. Les packs et l’illimité sont disponibles via Google Play. Les packs restent sur l’installation et sont perdus après effacement ou désinstallation ; l’illimité se restaure avec le même compte Google Play. Aucun indice à la demande ni publicité."
         },
         {
           "id": "e-ink",
@@ -164,7 +164,7 @@
         {
           "id": "content",
           "title": "Contenido del sitio",
-          "body": "Cosy Games presenta ocho juegos de lógica y de mesa sin conexión para Android. La aplicación está en pruebas y aún no está disponible para el público. Ofrece paquetes de vidas y vidas ilimitadas a través de Google Play, sin publicidad ni suscripciones. Este sitio web no procesa pagos."
+          "body": "Cosy Games presenta ocho juegos de lógica y de mesa sin conexión para Android. Ofrece paquetes de vidas y vidas ilimitadas a través de Google Play, sin publicidad ni suscripciones. Este sitio web no procesa pagos."
         },
         {
           "id": "resources",
@@ -202,7 +202,7 @@
         {
           "id": "limits",
           "title": "Vidas",
-          "body": "Las cinco vidas del día se restablecen cada día, sin acumularse, y se utilizan antes que las vidas adicionales. Reanudar una partida no consume vidas. Los paquetes y las vidas ilimitadas están disponibles mediante Google Play en las versiones de prueba compatibles. Los paquetes se pierden al borrar los datos o desinstalar; las vidas ilimitadas se restauran con la misma cuenta de Google Play. Sin pistas a petición ni publicidad."
+          "body": "Las cinco vidas del día se restablecen cada día, sin acumularse, y se utilizan antes que las vidas adicionales. Reanudar una partida no consume vidas. Los paquetes y las vidas ilimitadas están disponibles mediante Google Play. Los paquetes se pierden al borrar los datos o desinstalar; las vidas ilimitadas se restauran con la misma cuenta de Google Play. Sin pistas a petición ni publicidad."
         },
         {
           "id": "e-ink",

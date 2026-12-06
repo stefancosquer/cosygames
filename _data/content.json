@@ -5,11 +5,11 @@
     "description": "Eight classic puzzle and board games in one Android app. Play offline on phones, tablets and e-ink screens. English, French and Spanish.",
     "skip": "Skip to content",
     "languages": "Language",
-    "status": "Android · Private beta",
+    "status": "Android · 1.0",
     "hero": "Eight games.<br>One little collection.",
     "intro": "Sudoku, chess, word games and more. All together, offline, on your phone or tablet.",
     "discover": "Explore the games",
-    "availability": "In development. Not yet available on Google Play.",
+    "availability": "The first public release is coming to Google Play.",
     "collection": "The collection",
     "collection_intro": "A puzzle for yourself. A board to share.",
     "games": [
@@ -36,10 +36,10 @@
       ],
       [
         "Your language, your pace",
-        "English, French and Spanish, chosen from your device settings. Pick up your saved game whenever you like."
+        "Choose the interface and word-game languages independently: English, French or Spanish. Pick up your saved game whenever you like."
       ]
     ],
-    "limits": "The app includes 5 daily lives shared across the games. Resuming a game does not use a life.",
+    "limits": "Start up to 5 game sessions each day, shared across the collection. Resuming a game does not use a life. Optional life packs and lifetime unlimited play are available through Google Play. No ads or subscriptions.",
     "contact_title": "Stay in touch",
     "contact_body": "A question about the app, accessibility or your data? Write to us.",
     "privacy": "Privacy policy",
@@ -54,7 +54,7 @@
       ],
       [
         "Storage and deletion",
-        "Local data is kept until you clear it or uninstall the app. Beta updates may reset games but preserve statistics, preferences, life balances and purchase records. Android automatic backup and device transfer are disabled for app data. Extra lives from consumed packs are lost after uninstallation or clearing data and cannot be transferred. Unlimited lives can be restored with the same Google Play account. Cosy Games does not operate a cloud sync service."
+        "Local data is kept until you clear it or uninstall the app. Android automatic backup and device transfer are disabled for app data. Extra lives from consumed packs are lost after uninstallation or clearing data and cannot be transferred. Unlimited lives can be restored with the same Google Play account. Cosy Games does not operate a cloud sync service."
       ],
       [
         "This website",
@@ -90,7 +90,8 @@
     "back": "Back to the collection",
     "data_help": "How to delete your data",
     "publisher_details": "Publisher information",
-    "google_privacy": "Google Privacy Policy"
+    "google_privacy": "Google Privacy Policy",
+    "download": "View on Google Play"
   },
   "fr": {
     "language": "Français",
@@ -98,11 +99,11 @@
     "description": "Huit jeux de réflexion et de société dans une application Android. Jouez hors ligne sur téléphone, tablette et écran e-ink. Français, anglais et espagnol.",
     "skip": "Aller au contenu",
     "languages": "Langue",
-    "status": "Android · Bêta privée",
+    "status": "Android · 1.0",
     "hero": "Huit jeux.<br>Une petite collection.",
     "intro": "Sudoku, échecs, jeux de mots et plus encore. Tous réunis, hors ligne, sur votre téléphone ou votre tablette.",
     "discover": "Découvrir les jeux",
-    "availability": "En développement. Pas encore disponible sur Google Play.",
+    "availability": "La première version publique arrive sur Google Play.",
     "collection": "La collection",
     "collection_intro": "Une grille pour soi. Un plateau à partager.",
     "games": [
@@ -129,10 +130,10 @@
       ],
       [
         "Votre langue, votre rythme",
-        "Français, anglais et espagnol, selon les réglages de votre appareil. Retrouvez votre partie quand vous le souhaitez."
+        "Choisissez séparément la langue de l’interface et des jeux de mots : français, anglais ou espagnol. Retrouvez votre partie quand vous le souhaitez."
       ]
     ],
-    "limits": "L’application comprend 5 vies du jour communes aux jeux. Reprendre une partie ne consomme pas de vie.",
+    "limits": "Commencez jusqu’à 5 parties par jour, réparties comme vous le souhaitez entre les jeux. Reprendre une partie ne consomme pas de vie. Packs de vies et accès illimité à vie proposés en option sur Google Play. Sans publicité ni abonnement.",
     "contact_title": "Gardons le contact",
     "contact_body": "Une question sur l’application, l’accessibilité ou vos données ? Écrivez-nous.",
     "privacy": "Confidentialité",
@@ -147,7 +148,7 @@
       ],
       [
         "Conservation et suppression",
-        "Les données locales restent conservées jusqu’à leur suppression ou la désinstallation. Les mises à jour bêta peuvent réinitialiser les parties mais préservent statistiques, préférences, soldes de vies et justificatifs d’achats. Les sauvegardes Android automatiques et transferts entre appareils sont désactivés pour ces données. Les vies des packs consommés sont perdues après désinstallation ou effacement des données et ne sont pas transférables. L’illimité se restaure avec le même compte Google Play. Cosy Games ne propose pas de synchronisation cloud."
+        "Les données locales restent conservées jusqu’à leur suppression ou la désinstallation. Les sauvegardes Android automatiques et transferts entre appareils sont désactivés pour ces données. Les vies des packs consommés sont perdues après désinstallation ou effacement des données et ne sont pas transférables. L’illimité se restaure avec le même compte Google Play. Cosy Games ne propose pas de synchronisation cloud."
       ],
       [
         "Ce site web",
@@ -183,7 +184,8 @@
     "back": "Retour à la collection",
     "data_help": "Comment supprimer vos données",
     "publisher_details": "Informations sur l’éditeur",
-    "google_privacy": "Politique de confidentialité de Google"
+    "google_privacy": "Politique de confidentialité de Google",
+    "download": "Voir sur Google Play"
   },
   "es": {
     "language": "Español",
@@ -191,11 +193,11 @@
     "description": "Ocho juegos de lógica y de mesa en una aplicación Android. Juega sin conexión en teléfonos, tabletas y pantallas de tinta electrónica. Español, inglés y francés.",
     "skip": "Ir al contenido",
     "languages": "Idioma",
-    "status": "Android · Beta privada",
+    "status": "Android · 1.0",
     "hero": "Ocho juegos.<br>Una pequeña colección.",
     "intro": "Sudoku, ajedrez, juegos de palabras y mucho más. Todos juntos, sin conexión, en tu teléfono o tableta.",
     "discover": "Descubrir los juegos",
-    "availability": "En desarrollo. Aún no disponible en Google Play.",
+    "availability": "La primera versión pública llegará pronto a Google Play.",
     "collection": "La colección",
     "collection_intro": "Un reto para ti. Un tablero para compartir.",
     "games": [
@@ -222,10 +224,10 @@
       ],
       [
         "Tu idioma, tu ritmo",
-        "Español, inglés y francés, según los ajustes del dispositivo. Retoma tu partida cuando quieras."
+        "Elige por separado el idioma de la interfaz y de los juegos de palabras: español, francés o inglés. Retoma tu partida cuando quieras."
       ]
     ],
-    "limits": "La aplicación incluye 5 vidas diarias compartidas entre los juegos. Continuar una partida no consume una vida.",
+    "limits": "Empieza hasta 5 partidas al día, repartidas entre los juegos que prefieras. Reanudar una partida no consume vidas. Paquetes de vidas y acceso ilimitado de por vida opcionales a través de Google Play. Sin anuncios ni suscripciones.",
     "contact_title": "Sigamos en contacto",
     "contact_body": "¿Tienes alguna pregunta sobre la aplicación, la accesibilidad o tus datos? Escríbenos.",
     "privacy": "Privacidad",
@@ -240,7 +242,7 @@
       ],
       [
         "Conservación y eliminación",
-        "Los datos locales se conservan hasta que los borres o desinstales la app. Las actualizaciones beta pueden reiniciar partidas, pero conservan estadísticas, preferencias, saldos y registros de compra. Las copias automáticas de Android y la transferencia de datos entre dispositivos están desactivadas. Las vidas de paquetes consumidos se pierden al desinstalar o borrar los datos y no se transfieren. Las vidas ilimitadas se restauran con la misma cuenta de Google Play. Cosy Games no ofrece sincronización en la nube."
+        "Los datos locales se conservan hasta que los borres o desinstales la app. Las copias automáticas de Android y la transferencia de datos entre dispositivos están desactivadas. Las vidas de paquetes consumidos se pierden al desinstalar o borrar los datos y no se transfieren. Las vidas ilimitadas se restauran con la misma cuenta de Google Play. Cosy Games no ofrece sincronización en la nube."
       ],
       [
         "Este sitio web",
@@ -276,6 +278,7 @@
     "back": "Volver a la colección",
     "data_help": "Cómo eliminar tus datos",
     "publisher_details": "Información del editor",
-    "google_privacy": "Política de privacidad de Google"
+    "google_privacy": "Política de privacidad de Google",
+    "download": "Ver en Google Play"
   }
 }

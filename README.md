@@ -105,3 +105,12 @@ Still pending before removing the draft flag: settle the applicable publisher
 address/status disclosures for an app offering paid digital goods, review the
 support retention practice, and finish the Play Data safety declaration. Do not
 replace the missing legal details with a brand or invent a public address.
+
+## Public launch — 6 December 2026
+
+The site describes version 1.0, its five daily game sessions and optional one-time
+purchases. Interface and game languages can be chosen independently. The public
+Play release is being prepared; do not claim it is downloadable until the public
+listing is verified. Set `play_store_available: true` and update `availability`
+in all three languages once verified. The store URL is configured centrally.
+The existing editorial review flag and private publisher details are unchanged.

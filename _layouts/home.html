@@ -8,7 +8,11 @@ layout: default
       <p class="eyebrow">{{ t.status }}</p>
       <h1>{{ t.hero }}</h1>
       <p class="intro">{{ t.intro }}</p>
+      {% if site.play_store_available %}
+      <a class="cta" href="{{ site.play_store_url }}">{{ t.download }} <span aria-hidden="true">↗</span></a>
+      {% else %}
       <a class="cta" href="#games">{{ t.discover }} <span aria-hidden="true">↘</span></a>
+      {% endif %}
       <p class="availability">{{ t.availability }}</p>
     </div>
     <div class="art" aria-hidden="true">
