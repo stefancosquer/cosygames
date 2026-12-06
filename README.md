@@ -131,3 +131,13 @@ Private publisher details remain unpublished.
   of the three homepages. Submission does not guarantee indexing or a date.
 - GEO uses the same crawlable, factual content. No special AI file or ranking
   promise is needed; see [Google's guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide).
+
+Search Console status at deployment (6 December 2026): URL-prefix property
+`https://cosygames.app/` verified for the publisher. Sitemap submitted, but Google
+initially reports it could not be fetched. Its live inspection of `/fr/` still
+uses the old blocking robots.txt (report last fetched 30 November, 27 bytes).
+A robots.txt recrawl request was accepted. The deployed file now allows crawling,
+and all 12 sitemap pages return HTTP 200 without noindex. Recheck Google's
+robots.txt report before retrying homepage indexing; no indexing request was
+accepted yet and no search appearance is claimed.
+Google generative-search visibility is set to inherited `Include`; no change was needed.
